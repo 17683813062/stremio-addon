@@ -1,0 +1,53 @@
+{
+  "id": "org.example.staticmovie",
+  "version": "1.0.0",
+  "name": "静态影视示例",
+  "description": "纯 JSON 静态插件示例：4 部开源电影 + 1 部剧集 + 字幕，不依赖任何后端服务",
+  "logo": "https://static-movie-addon.example/assets/logo.png",
+  "background": "https://static-movie-addon.example/assets/background.jpg",
+  "contactEmail": "you@example.com",
+
+  "resources": [
+    "catalog",
+    { "name": "stream", "types": ["movie", "series"], "idPrefixes": ["demo_"] },
+    { "name": "subtitles", "types": ["movie"], "idPrefixes": ["demo_"] }
+  ],
+
+  "types": ["movie", "series"],
+
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "demo-movies",
+      "name": "示例电影",
+      "extra": [{ "name": "search", "isRequired": false }, { "name": "genre", "options": ["动画", "科幻", "剧情"], "optionsLimit": 1 }]
+    },
+    {
+      "type": "series",
+      "id": "demo-series",
+      "name": "示例剧集"
+    }
+  ],
+
+  "behaviorHints": {
+    "configurable": true,
+    "adult": false,
+    "p2p": false
+  },
+
+  "config": [
+    {
+      "key": "preferredQuality",
+      "type": "select",
+      "title": "首选画质",
+      "default": "720p",
+      "options": ["360p", "480p", "720p", "1080p"]
+    },
+    {
+      "key": "autoPlay",
+      "type": "checkbox",
+      "title": "自动播放下一集",
+      "default": "unchecked"
+    }
+  ]
+}

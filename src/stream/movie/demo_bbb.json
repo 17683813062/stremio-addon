@@ -1,0 +1,29 @@
+{
+  "streams": [
+    {
+      "name": "1080p",
+      "title": "MP4 · 1080p · 直连",
+      "url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4",
+      "behaviorHints": {
+        "bingeGroup": "demo-bbb-1080p",
+        "notWebReady": false
+      }
+    },
+    {
+      "name": "720p",
+      "title": "MP4 · 720p · 直连",
+      "url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4",
+      "behaviorHints": {
+        "bingeGroup": "demo-bbb-720p"
+      }
+    },
+    {
+      "name": "360p",
+      "title": "MP4 · 360p · 直连",
+      "url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+      "behaviorHints": {
+        "bingeGroup": "demo-bbb-360p"
+      }
+    }
+  ]
+}

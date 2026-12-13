@@ -1,0 +1,15 @@
+{
+  "metas": [
+    {
+      "id": "demo_series1",
+      "type": "series",
+      "name": "示例剧集：开源短片合集",
+      "releaseInfo": "2008-2012",
+      "poster": "{{BASE_URL}}/assets/poster-series.png",
+      "posterShape": "poster",
+      "genres": ["动画", "合集"],
+      "description": "演示剧集类型：每集有独立的 video id，形如 demo_series1_s1e1。",
+      "runtime": "20 min"
+    }
+  ]
+}

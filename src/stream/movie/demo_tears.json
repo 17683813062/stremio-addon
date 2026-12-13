@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "720p",
+      "title": "MP4 · 720p · 直连",
+      "url": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+      "behaviorHints": {
+        "bingeGroup": "demo-tears-720p"
+      }
+    },
+    {
+      "name": "外部页面",
+      "title": "跳转到 Blender 官方页面",
+      "externalUrl": "https://mango.blender.org/"
+    }
+  ]
+}
