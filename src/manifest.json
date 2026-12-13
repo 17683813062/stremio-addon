@@ -9,6 +9,7 @@
 
   "resources": [
     "catalog",
+    { "name": "meta", "types": ["movie", "series"], "idPrefixes": ["demo_"] },
     { "name": "stream", "types": ["movie", "series"], "idPrefixes": ["demo_"] },
     { "name": "subtitles", "types": ["movie"], "idPrefixes": ["demo_"] }
   ],
