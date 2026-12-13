@@ -1,0 +1,20 @@
+{
+  "streams": [
+    {
+      "name": "1080p",
+      "title": "MP4 · 1080p · 直连",
+      "url": "https://test-videos.co.uk/vids/jellyfish/mp4/h264/1080/Jellyfish_1080_10s_1MB.mp4",
+      "behaviorHints": {
+        "bingeGroup": "demo-jellyfish-1080p"
+      }
+    },
+    {
+      "name": "720p",
+      "title": "MP4 · 720p · 直连",
+      "url": "https://test-videos.co.uk/vids/jellyfish/mp4/h264/720/Jellyfish_720_10s_1MB.mp4",
+      "behaviorHints": {
+        "bingeGroup": "demo-jellyfish-720p"
+      }
+    }
+  ]
+}

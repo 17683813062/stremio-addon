@@ -1,0 +1,11 @@
+{
+  "subtitles": [
+    {
+      "id": "demo_jellyfish_zh",
+      "url": "https://17683813062.github.io/stremio-addon/subtitles/movie/demo_jellyfish.srt",
+      "lang": "chi",
+      "title": "中文 (SRT, static)",
+      "long_title": "中文 · 由静态插件托管的 SRT 字幕"
+    }
+  ]
+}

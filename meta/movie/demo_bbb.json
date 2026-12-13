@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "demo_bbb",
+    "type": "movie",
+    "name": "大兔子邦尼 (Big Buck Bunny)",
+    "releaseInfo": "2008",
+    "released": "2008-05-20T00:00:00.000Z",
+    "poster": "https://17683813062.github.io/stremio-addon/assets/poster-bbb.png",
+    "posterShape": "poster",
+    "background": "https://17683813062.github.io/stremio-addon/assets/poster-bbb.png",
+    "genres": [
+      "动画",
+      "家庭"
+    ],
+    "description": "Blender 基金会开源动画短片，创意公用领域授权，可自由使用与再分发。讲述一只大兔子与森林朋友们的故事。",
+    "runtime": "10 min",
+    "language": "英语",
+    "country": "美国",
+    "director": [
+      "Sacha Goedegebure"
+    ],
+    "imdbRating": "7.5",
+    "website": "https://peach.blender.org",
+    "behaviorHints": {
+      "defaultVideoId": "demo_bbb"
+    },
+    "links": [
+      {
+        "name": "开源主页",
+        "category": "Stremio",
+        "url": "https://studio.blender.org/films/big-buck-bunny/"
+      }
+    ]
+  }
+}

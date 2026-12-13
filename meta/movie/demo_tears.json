@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "demo_tears",
+    "type": "movie",
+    "name": "钢之泪 (Tears of Steel)",
+    "releaseInfo": "2012",
+    "released": "2012-09-28T00:00:00.000Z",
+    "poster": "https://17683813062.github.io/stremio-addon/assets/poster-tears.png",
+    "posterShape": "poster",
+    "background": "https://17683813062.github.io/stremio-addon/assets/poster-tears.png",
+    "genres": [
+      "科幻",
+      "剧情"
+    ],
+    "description": "Blender 基金会与 mangasuper 合作的科幻短片，探索实时渲染电影的可能性。",
+    "runtime": "12 min",
+    "language": "英语",
+    "country": "荷兰",
+    "director": [
+      "Blender Institute"
+    ],
+    "imdbRating": "7.0",
+    "website": "https://mango.blender.org",
+    "behaviorHints": {
+      "defaultVideoId": "demo_tears"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "streams": [
+    {
+      "name": "720p",
+      "title": "MP4 · 720p · 直连",
+      "url": "https://test-videos.co.uk/vids/sintel/mp4/h264/720/Sintel_720_10s_1MB.mp4",
+      "behaviorHints": {
+        "bingeGroup": "demo-sintel-720p"
+      }
+    },
+    {
+      "name": "360p",
+      "title": "MP4 · 360p · 直连",
+      "url": "https://test-videos.co.uk/vids/sintel/mp4/h264/360/Sintel_360_10s_1MB.mp4",
+      "behaviorHints": {
+        "bingeGroup": "demo-sintel-360p"
+      }
+    },
+    {
+      "name": "YouTube",
+      "title": "YouTube · 官方频道",
+      "ytId": "eRsGyueVLvQ"
+    }
+  ]
+}

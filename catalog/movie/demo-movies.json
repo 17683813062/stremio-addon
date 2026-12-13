@@ -1,0 +1,64 @@
+{
+  "metas": [
+    {
+      "id": "demo_bbb",
+      "type": "movie",
+      "name": "大兔子邦尼 (Big Buck Bunny)",
+      "releaseInfo": "2008",
+      "poster": "https://17683813062.github.io/stremio-addon/assets/poster-bbb.png",
+      "posterShape": "poster",
+      "genres": [
+        "动画",
+        "家庭"
+      ],
+      "description": "Blender 基金会开源动画短片，创意公用领域授权，可自由使用与再分发。",
+      "runtime": "10 min",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "demo_sintel",
+      "type": "movie",
+      "name": "辛特尔 (Sintel)",
+      "releaseInfo": "2010",
+      "poster": "https://17683813062.github.io/stremio-addon/assets/poster-sintel.png",
+      "posterShape": "poster",
+      "genres": [
+        "动画",
+        "奇幻"
+      ],
+      "description": "Blender 开源电影，讲述少女与龙的重逢旅程，采用 CC BY 3.0 授权。",
+      "runtime": "15 min",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "demo_tears",
+      "type": "movie",
+      "name": "钢之泪 (Tears of Steel)",
+      "releaseInfo": "2012",
+      "poster": "https://17683813062.github.io/stremio-addon/assets/poster-tears.png",
+      "posterShape": "poster",
+      "genres": [
+        "科幻",
+        "剧情"
+      ],
+      "description": "Blender 基金会与 mangasuper 合作的科幻短片，探索实时渲染电影的可能性。",
+      "runtime": "12 min",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "demo_jellyfish",
+      "type": "movie",
+      "name": "水母 (Jellyfish)",
+      "releaseInfo": "2007",
+      "poster": "https://17683813062.github.io/stremio-addon/assets/poster-jellyfish.png",
+      "posterShape": "poster",
+      "genres": [
+        "纪录片",
+        "自然"
+      ],
+      "description": "著名水母延时摄影短片，演示多画质播放源。",
+      "runtime": "3 min",
+      "imdbRating": "6.8"
+    }
+  ]
+}

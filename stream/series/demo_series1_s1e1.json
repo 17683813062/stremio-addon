@@ -1,0 +1,20 @@
+{
+  "streams": [
+    {
+      "name": "720p",
+      "title": "第 1 集 · 720p",
+      "url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4",
+      "behaviorHints": {
+        "bingeGroup": "demo-series-720p"
+      }
+    },
+    {
+      "name": "360p",
+      "title": "第 1 集 · 360p",
+      "url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+      "behaviorHints": {
+        "bingeGroup": "demo-series-360p"
+      }
+    }
+  ]
+}

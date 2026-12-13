@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "demo_sintel",
+    "type": "movie",
+    "name": "辛特尔 (Sintel)",
+    "releaseInfo": "2010",
+    "released": "2010-09-27T00:00:00.000Z",
+    "poster": "https://17683813062.github.io/stremio-addon/assets/poster-sintel.png",
+    "posterShape": "poster",
+    "background": "https://17683813062.github.io/stremio-addon/assets/poster-sintel.png",
+    "genres": [
+      "动画",
+      "奇幻"
+    ],
+    "description": "Blender 开源电影，讲述少女与龙的重逢旅程，采用 CC BY 3.0 授权。",
+    "runtime": "15 min",
+    "language": "英语",
+    "country": "荷兰",
+    "director": [
+      "Dylan Sisson"
+    ],
+    "imdbRating": "7.4",
+    "website": "https://durian.blender.org",
+    "behaviorHints": {
+      "defaultVideoId": "demo_sintel"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "demo_jellyfish",
+    "type": "movie",
+    "name": "水母 (Jellyfish)",
+    "releaseInfo": "2007",
+    "released": "2007-03-01T00:00:00.000Z",
+    "poster": "https://17683813062.github.io/stremio-addon/assets/poster-jellyfish.png",
+    "posterShape": "poster",
+    "background": "https://17683813062.github.io/stremio-addon/assets/poster-jellyfish.png",
+    "genres": [
+      "纪录片",
+      "自然"
+    ],
+    "description": "著名水母延时摄影短片，演示多画质播放源与字幕功能。",
+    "runtime": "3 min",
+    "language": "无对白",
+    "country": "美国",
+    "imdbRating": "6.8",
+    "behaviorHints": {
+      "defaultVideoId": "demo_jellyfish"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "id": "demo_series1",
+    "type": "series",
+    "name": "示例剧集：开源短片合集",
+    "releaseInfo": "2008-2012",
+    "poster": "https://17683813062.github.io/stremio-addon/assets/poster-series.png",
+    "posterShape": "poster",
+    "background": "https://17683813062.github.io/stremio-addon/assets/poster-series.png",
+    "genres": [
+      "动画",
+      "合集"
+    ],
+    "description": "演示剧集类型的静态插件结构：每集是一个独立 video，播放时 Stremio 会按 video id 请求对应的 stream 文件。",
+    "runtime": "20 min",
+    "language": "英语",
+    "country": "美国",
+    "videos": [
+      {
+        "id": "demo_series1_s1e1",
+        "title": "第 1 集 · 大兔子邦尼",
+        "season": 1,
+        "episode": 1,
+        "released": "2008-05-20T00:00:00.000Z",
+        "thumbnail": "https://17683813062.github.io/stremio-addon/assets/poster-bbb.png",
+        "overview": "第一集：大兔子邦尼。"
+      },
+      {
+        "id": "demo_series1_s1e2",
+        "title": "第 2 集 · 辛特尔",
+        "season": 1,
+        "episode": 2,
+        "released": "2010-09-27T00:00:00.000Z",
+        "thumbnail": "https://17683813062.github.io/stremio-addon/assets/poster-sintel.png",
+        "overview": "第二集：辛特尔。"
+      },
+      {
+        "id": "demo_series1_s1e3",
+        "title": "第 3 集 · 钢之泪",
+        "season": 1,
+        "episode": 3,
+        "released": "2012-09-28T00:00:00.000Z",
+        "thumbnail": "https://17683813062.github.io/stremio-addon/assets/poster-tears.png",
+        "overview": "第三集：钢之泪。"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "demo_series1_s1e1"
+    }
+  }
+}

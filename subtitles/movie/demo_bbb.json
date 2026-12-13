@@ -1,0 +1,18 @@
+{
+  "subtitles": [
+    {
+      "id": "demo_bbb_en",
+      "url": "https://17683813062.github.io/stremio-addon/subtitles/movie/demo_bbb.srt",
+      "lang": "eng",
+      "title": "English (SRT, static)",
+      "long_title": "English · 由静态插件托管的 SRT 字幕"
+    },
+    {
+      "id": "demo_bbb_zh",
+      "url": "https://17683813062.github.io/stremio-addon/subtitles/movie/demo_bbb.srt",
+      "lang": "chi",
+      "title": "中文 (SRT, static)",
+      "long_title": "中文 · 由静态插件托管的 SRT 字幕"
+    }
+  ]
+}
