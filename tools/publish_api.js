@@ -68,10 +68,12 @@ function api(method, endpoint, body) {
   });
 }
 
-/** 递归收集目录内所有文件 */
+/** 递归收集目录内所有文件（排除 .git 等内部目录） */
 function collect(dir, base = '') {
   const out = [];
+  const SKIP = new Set(['.git', 'node_modules', '.workbuddy']);
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (SKIP.has(entry.name)) continue;
     const full = path.join(dir, entry.name);
     const rel = base ? `${base}/${entry.name}` : entry.name;
     if (entry.isDirectory()) out.push(...collect(full, rel));
