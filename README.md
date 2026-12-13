@@ -78,24 +78,69 @@ python tools/verify.py
 
 ## 四、部署
 
-### GitHub Pages（推荐，免费）
+### GitHub Pages — gh-pages 分支方案（推荐，已实际使用）
+
+一条命令完成"构建 → 自检 → 推送站点"：
 
 ```bash
-git init && git add . && git commit -m "static stremio addon"
-# 在仓库 Settings -> Pages 选择分支根目录
+python tools/publish_ghpages.py --repo 你的用户名/仓库名
 ```
 
-构建时指定 Pages 域名：
+脚本会：构建产物（自动把 `{{BASE_URL}}` 替换成 `https://你的用户名.github.io/仓库名`）→ 跑协议自检 → 把 `dist/` 提交到 `gh-pages` 分支并推送。
+
+首次使用需在仓库 Settings → Pages 把 Source 选为 **Deploy from a branch**，分支选 `gh-pages`、目录选 `/ (root)`。
+
+也可以手动走一遍：
 
 ```bash
 python tools/build.py --base-url https://你的用户名.github.io/仓库名
+python tools/verify.py
+# 然后把 dist/ 内容推到 gh-pages 分支根目录
 ```
 
-把 `dist/` 设为发布目录，然后安装 `https://你的用户名.github.io/仓库名/manifest.json`。
+> **为什么不默认用 GitHub Actions？** Actions 的 workflow 文件推送需要 token 带 `workflow` scope，普通 OAuth token 没有该权限，GitHub 会返回 404 拒绝（隐藏权限细节，容易误判成路径问题）。gh-pages 分支方案只需普通 push 权限，任何 token 都能用。若你的 token 有 `workflow` scope，用 Actions 也能自动构建，无需手动跑脚本。
+
+### GitHub Pages — Actions 方案（token 有 workflow 权限时）
+
+在 `.github/workflows/deploy.yml` 中配置：
+
+```yaml
+name: Deploy to GitHub Pages
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python tools/make_posters.py
+      - run: python tools/build.py --base-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
+      - run: python tools/verify.py
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+```
+
+然后在 Settings → Pages 把 Source 选为 **GitHub Actions**。
 
 ### Vercel / Netlify
 
-把 `dist/` 作为发布目录，构建命令填 `python tools/build.py --base-url <你的域名>`，输出目录填 `dist`。
+把 `dist/` 作为发布目录，构建命令填 `python tools/build.py --base-url <你的域名>`，输出目录填 `dist`。`vercel.json` 已预置构建命令与 CORS 头。
 
 ### 对象存储 + CDN（腾讯云 COS / 阿里云 OSS）
 
