@@ -6,6 +6,21 @@
 
 ---
 
+## 在线地址（全部插件统一汇总）
+
+本插件已并入统一仓库 `movie-hub`。**所有影视插件的在线地址**汇总在 `movie-hub/README.md`，这里一并列出：
+
+| 插件 | manifest.json 地址 | 说明 |
+|---|---|---|
+| 橘子TV · 实时影视 | `https://17683813062.github.io/movie-hub/juzitv87/manifest.json` | 零后端、运行时获取、剧集完整 |
+| 韩小圈影视 | `https://17683813062.github.io/movie-hub/jennyhow/manifest.json` | 静态预生成 + 直连 CDN |
+| **本插件（静态示例）** | `https://17683813062.github.io/movie-hub/demo/manifest.json` | 教学演示数据 |
+| 旧地址（仍可用） | `https://17683813062.github.io/stremio-addon/manifest.json` | 迁移前的独立仓库 |
+
+网页壳子：`https://17683813062.github.io/stremio-web-player/`
+
+---
+
 ## 一、核心原理
 
 静态插件的**文件路径直接映射 URL 路径**。协议要求的每类资源，文件放在对应位置即可：
